@@ -1,0 +1,3482 @@
+{
+  "company": {
+    "name": "Alderwick Systems",
+    "domain": "alderwick.example",
+    "industry": "industrial IoT sensors and fleet telemetry",
+    "size_employees": 92,
+    "hq": "Leeds, UK",
+    "note": "FICTIONAL company. All people, roles, posts, patents, projects and events are invented. No real persons or employers are represented."
+  },
+  "nodes": {
+    "p001": {
+      "type": "person",
+      "id": "p001",
+      "name": "Joaquin Pillai",
+      "role": "CEO",
+      "department": "Executive",
+      "email": "joaquin.pillai@alderwick.example"
+    },
+    "p002": {
+      "type": "person",
+      "id": "p002",
+      "name": "Hana Ademola",
+      "role": "CFO",
+      "department": "Executive",
+      "email": "hana.ademola@alderwick.example"
+    },
+    "p003": {
+      "type": "person",
+      "id": "p003",
+      "name": "Elena Duval",
+      "role": "COO",
+      "department": "Executive",
+      "email": "elena.duval@alderwick.example"
+    },
+    "p004": {
+      "type": "person",
+      "id": "p004",
+      "name": "Sofia Szabo",
+      "role": "CTO",
+      "department": "Executive",
+      "email": "sofia.szabo@alderwick.example"
+    },
+    "p005": {
+      "type": "person",
+      "id": "p005",
+      "name": "Ravi Mensah",
+      "role": "VP Engineering",
+      "department": "Engineering",
+      "email": "ravi.mensah@alderwick.example"
+    },
+    "p006": {
+      "type": "person",
+      "id": "p006",
+      "name": "Kasper Bell",
+      "role": "Engineering Manager, Platform",
+      "department": "Engineering",
+      "email": "kasper.bell@alderwick.example"
+    },
+    "p007": {
+      "type": "person",
+      "id": "p007",
+      "name": "Dalia Beaumont",
+      "role": "Engineering Manager, Devices",
+      "department": "Engineering",
+      "email": "dalia.beaumont@alderwick.example"
+    },
+    "p008": {
+      "type": "person",
+      "id": "p008",
+      "name": "Aisha Lund",
+      "role": "Engineering Manager, Data",
+      "department": "Engineering",
+      "email": "aisha.lund@alderwick.example"
+    },
+    "p009": {
+      "type": "person",
+      "id": "p009",
+      "name": "Devon Petrov",
+      "role": "Backend Engineer",
+      "department": "Engineering",
+      "email": "devon.petrov@alderwick.example"
+    },
+    "p010": {
+      "type": "person",
+      "id": "p010",
+      "name": "Ines Rousseau",
+      "role": "Backend Engineer",
+      "department": "Engineering",
+      "email": "ines.rousseau@alderwick.example"
+    },
+    "p011": {
+      "type": "person",
+      "id": "p011",
+      "name": "Nadia Braun",
+      "role": "Backend Engineer",
+      "department": "Engineering",
+      "email": "nadia.braun@alderwick.example"
+    },
+    "p012": {
+      "type": "person",
+      "id": "p012",
+      "name": "Victor Weber",
+      "role": "Backend Engineer",
+      "department": "Engineering",
+      "email": "victor.weber@alderwick.example"
+    },
+    "p013": {
+      "type": "person",
+      "id": "p013",
+      "name": "Thandi Ali",
+      "role": "Senior Backend Engineer",
+      "department": "Engineering",
+      "email": "thandi.ali@alderwick.example"
+    },
+    "p014": {
+      "type": "person",
+      "id": "p014",
+      "name": "Saoirse McAllister",
+      "role": "Senior Backend Engineer",
+      "department": "Engineering",
+      "email": "saoirse.mcallister@alderwick.example"
+    },
+    "p015": {
+      "type": "person",
+      "id": "p015",
+      "name": "Stefan Diallo",
+      "role": "Senior Backend Engineer",
+      "department": "Engineering",
+      "email": "stefan.diallo@alderwick.example"
+    },
+    "p016": {
+      "type": "person",
+      "id": "p016",
+      "name": "Mateus Haugen",
+      "role": "Firmware Engineer",
+      "department": "Engineering",
+      "email": "mateus.haugen@alderwick.example"
+    },
+    "p017": {
+      "type": "person",
+      "id": "p017",
+      "name": "Mara Bergstrom",
+      "role": "Firmware Engineer",
+      "department": "Engineering",
+      "email": "mara.bergstrom@alderwick.example"
+    },
+    "p018": {
+      "type": "person",
+      "id": "p018",
+      "name": "Yusuf Levi",
+      "role": "Firmware Engineer",
+      "department": "Engineering",
+      "email": "yusuf.levi@alderwick.example"
+    },
+    "p019": {
+      "type": "person",
+      "id": "p019",
+      "name": "Priya Boateng",
+      "role": "Firmware Engineer",
+      "department": "Engineering",
+      "email": "priya.boateng@alderwick.example"
+    },
+    "p020": {
+      "type": "person",
+      "id": "p020",
+      "name": "Emeka Reyes",
+      "role": "Data Engineer",
+      "department": "Engineering",
+      "email": "emeka.reyes@alderwick.example"
+    },
+    "p021": {
+      "type": "person",
+      "id": "p021",
+      "name": "Dmitri Haddad",
+      "role": "Data Engineer",
+      "department": "Engineering",
+      "email": "dmitri.haddad@alderwick.example"
+    },
+    "p022": {
+      "type": "person",
+      "id": "p022",
+      "name": "Imani Volkov",
+      "role": "Data Engineer",
+      "department": "Engineering",
+      "email": "imani.volkov@alderwick.example"
+    },
+    "p023": {
+      "type": "person",
+      "id": "p023",
+      "name": "Emil Silva",
+      "role": "QA Engineer",
+      "department": "Engineering",
+      "email": "emil.silva@alderwick.example"
+    },
+    "p024": {
+      "type": "person",
+      "id": "p024",
+      "name": "Clara Kowalski",
+      "role": "QA Engineer",
+      "department": "Engineering",
+      "email": "clara.kowalski@alderwick.example"
+    },
+    "p025": {
+      "type": "person",
+      "id": "p025",
+      "name": "Mateo Fried",
+      "role": "QA Engineer",
+      "department": "Engineering",
+      "email": "mateo.fried@alderwick.example"
+    },
+    "p026": {
+      "type": "person",
+      "id": "p026",
+      "name": "Henrik Larsen",
+      "role": "IT Administrator",
+      "department": "Engineering",
+      "email": "henrik.larsen@alderwick.example"
+    },
+    "p027": {
+      "type": "person",
+      "id": "p027",
+      "name": "Lucia Hassan",
+      "role": "IT Administrator",
+      "department": "Engineering",
+      "email": "lucia.hassan@alderwick.example"
+    },
+    "p028": {
+      "type": "person",
+      "id": "p028",
+      "name": "Graham Rahman",
+      "role": "Security Engineer",
+      "department": "Engineering",
+      "email": "graham.rahman@alderwick.example"
+    },
+    "p029": {
+      "type": "person",
+      "id": "p029",
+      "name": "Solveig Novak",
+      "role": "Security Engineer",
+      "department": "Engineering",
+      "email": "solveig.novak@alderwick.example"
+    },
+    "p030": {
+      "type": "person",
+      "id": "p030",
+      "name": "Naomi Vasquez",
+      "role": "DevOps Engineer",
+      "department": "Engineering",
+      "email": "naomi.vasquez@alderwick.example"
+    },
+    "p031": {
+      "type": "person",
+      "id": "p031",
+      "name": "Camille Whitfield",
+      "role": "DevOps Engineer",
+      "department": "Engineering",
+      "email": "camille.whitfield@alderwick.example"
+    },
+    "p032": {
+      "type": "person",
+      "id": "p032",
+      "name": "Arjun Vega",
+      "role": "VP Sales",
+      "department": "Sales",
+      "email": "arjun.vega@alderwick.example"
+    },
+    "p033": {
+      "type": "person",
+      "id": "p033",
+      "name": "Yuki Nkosi",
+      "role": "Account Executive",
+      "department": "Sales",
+      "email": "yuki.nkosi@alderwick.example"
+    },
+    "p034": {
+      "type": "person",
+      "id": "p034",
+      "name": "Tariq Pritchard",
+      "role": "Account Executive",
+      "department": "Sales",
+      "email": "tariq.pritchard@alderwick.example"
+    },
+    "p035": {
+      "type": "person",
+      "id": "p035",
+      "name": "Leila Torres",
+      "role": "Account Executive",
+      "department": "Sales",
+      "email": "leila.torres@alderwick.example"
+    },
+    "p036": {
+      "type": "person",
+      "id": "p036",
+      "name": "Zanele Byrne",
+      "role": "Account Executive",
+      "department": "Sales",
+      "email": "zanele.byrne@alderwick.example"
+    },
+    "p037": {
+      "type": "person",
+      "id": "p037",
+      "name": "Diego Okeke",
+      "role": "Account Executive",
+      "department": "Sales",
+      "email": "diego.okeke@alderwick.example"
+    },
+    "p038": {
+      "type": "person",
+      "id": "p038",
+      "name": "Wren Lindqvist",
+      "role": "Account Executive",
+      "department": "Sales",
+      "email": "wren.lindqvist@alderwick.example"
+    },
+    "p039": {
+      "type": "person",
+      "id": "p039",
+      "name": "Tomas Osei",
+      "role": "Sales Engineer",
+      "department": "Sales",
+      "email": "tomas.osei@alderwick.example"
+    },
+    "p040": {
+      "type": "person",
+      "id": "p040",
+      "name": "Callum Costa",
+      "role": "Sales Engineer",
+      "department": "Sales",
+      "email": "callum.costa@alderwick.example"
+    },
+    "p041": {
+      "type": "person",
+      "id": "p041",
+      "name": "Ruth Abara",
+      "role": "Sales Engineer",
+      "department": "Sales",
+      "email": "ruth.abara@alderwick.example"
+    },
+    "p042": {
+      "type": "person",
+      "id": "p042",
+      "name": "Mireille Ellison",
+      "role": "SDR",
+      "department": "Sales",
+      "email": "mireille.ellison@alderwick.example"
+    },
+    "p043": {
+      "type": "person",
+      "id": "p043",
+      "name": "Liam Halvorsen",
+      "role": "SDR",
+      "department": "Sales",
+      "email": "liam.halvorsen@alderwick.example"
+    },
+    "p044": {
+      "type": "person",
+      "id": "p044",
+      "name": "Freya Visser",
+      "role": "Sales Operations Manager",
+      "department": "Sales",
+      "email": "freya.visser@alderwick.example"
+    },
+    "p045": {
+      "type": "person",
+      "id": "p045",
+      "name": "Jonah Mehta",
+      "role": "Customer Success Manager",
+      "department": "Sales",
+      "email": "jonah.mehta@alderwick.example"
+    },
+    "p046": {
+      "type": "person",
+      "id": "p046",
+      "name": "Kwame Fontaine",
+      "role": "Customer Success Manager",
+      "department": "Sales",
+      "email": "kwame.fontaine@alderwick.example"
+    },
+    "p047": {
+      "type": "person",
+      "id": "p047",
+      "name": "Aaron Donnelly",
+      "role": "VP Marketing",
+      "department": "Marketing",
+      "email": "aaron.donnelly@alderwick.example"
+    },
+    "p048": {
+      "type": "person",
+      "id": "p048",
+      "name": "Fiona Ramachandran",
+      "role": "Content Marketer",
+      "department": "Marketing",
+      "email": "fiona.ramachandran@alderwick.example"
+    },
+    "p049": {
+      "type": "person",
+      "id": "p049",
+      "name": "Sanne Moreau",
+      "role": "Content Marketer",
+      "department": "Marketing",
+      "email": "sanne.moreau@alderwick.example"
+    },
+    "p050": {
+      "type": "person",
+      "id": "p050",
+      "name": "Pavel Sorrel",
+      "role": "Demand Generation Manager",
+      "department": "Marketing",
+      "email": "pavel.sorrel@alderwick.example"
+    },
+    "p051": {
+      "type": "person",
+      "id": "p051",
+      "name": "Bjorn van Dijk",
+      "role": "Demand Generation Manager",
+      "department": "Marketing",
+      "email": "bjorn.vandijk@alderwick.example"
+    },
+    "p052": {
+      "type": "person",
+      "id": "p052",
+      "name": "Ruben Kobayashi",
+      "role": "Product Marketer",
+      "department": "Marketing",
+      "email": "ruben.kobayashi@alderwick.example"
+    },
+    "p053": {
+      "type": "person",
+      "id": "p053",
+      "name": "Greta Tanaka",
+      "role": "Product Marketer",
+      "department": "Marketing",
+      "email": "greta.tanaka@alderwick.example"
+    },
+    "p054": {
+      "type": "person",
+      "id": "p054",
+      "name": "Anouk Jensen",
+      "role": "Events Manager",
+      "department": "Marketing",
+      "email": "anouk.jensen@alderwick.example"
+    },
+    "p055": {
+      "type": "person",
+      "id": "p055",
+      "name": "Ingrid Okafor",
+      "role": "Brand Designer",
+      "department": "Marketing",
+      "email": "ingrid.okafor@alderwick.example"
+    },
+    "p056": {
+      "type": "person",
+      "id": "p056",
+      "name": "Amara Pillai",
+      "role": "Brand Designer",
+      "department": "Marketing",
+      "email": "amara.pillai@alderwick.example"
+    },
+    "p057": {
+      "type": "person",
+      "id": "p057",
+      "name": "Lucas Ademola",
+      "role": "HR Director",
+      "department": "People",
+      "email": "lucas.ademola@alderwick.example"
+    },
+    "p058": {
+      "type": "person",
+      "id": "p058",
+      "name": "Omar Duval",
+      "role": "People Operations Coordinator",
+      "department": "People",
+      "email": "omar.duval@alderwick.example"
+    },
+    "p059": {
+      "type": "person",
+      "id": "p059",
+      "name": "Felix Szabo",
+      "role": "People Operations Coordinator",
+      "department": "People",
+      "email": "felix.szabo@alderwick.example"
+    },
+    "p060": {
+      "type": "person",
+      "id": "p060",
+      "name": "Marcus Mensah",
+      "role": "People Operations Coordinator",
+      "department": "People",
+      "email": "marcus.mensah@alderwick.example"
+    },
+    "p061": {
+      "type": "person",
+      "id": "p061",
+      "name": "Noa Bell",
+      "role": "Technical Recruiter",
+      "department": "People",
+      "email": "noa.bell@alderwick.example"
+    },
+    "p062": {
+      "type": "person",
+      "id": "p062",
+      "name": "Joaquin Diallo",
+      "role": "Technical Recruiter",
+      "department": "People",
+      "email": "joaquin.diallo@alderwick.example"
+    },
+    "p063": {
+      "type": "person",
+      "id": "p063",
+      "name": "Hana Haugen",
+      "role": "L&D Specialist",
+      "department": "People",
+      "email": "hana.haugen@alderwick.example"
+    },
+    "p064": {
+      "type": "person",
+      "id": "p064",
+      "name": "Elena Bergstrom",
+      "role": "Office Manager",
+      "department": "People",
+      "email": "elena.bergstrom@alderwick.example"
+    },
+    "p065": {
+      "type": "person",
+      "id": "p065",
+      "name": "Sofia Levi",
+      "role": "Financial Controller",
+      "department": "Finance",
+      "email": "sofia.levi@alderwick.example"
+    },
+    "p066": {
+      "type": "person",
+      "id": "p066",
+      "name": "Ravi Boateng",
+      "role": "FP&A Analyst",
+      "department": "Finance",
+      "email": "ravi.boateng@alderwick.example"
+    },
+    "p067": {
+      "type": "person",
+      "id": "p067",
+      "name": "Kasper Reyes",
+      "role": "FP&A Analyst",
+      "department": "Finance",
+      "email": "kasper.reyes@alderwick.example"
+    },
+    "p068": {
+      "type": "person",
+      "id": "p068",
+      "name": "Dalia Haddad",
+      "role": "Accountant",
+      "department": "Finance",
+      "email": "dalia.haddad@alderwick.example"
+    },
+    "p069": {
+      "type": "person",
+      "id": "p069",
+      "name": "Aisha Volkov",
+      "role": "Accountant",
+      "department": "Finance",
+      "email": "aisha.volkov@alderwick.example"
+    },
+    "p070": {
+      "type": "person",
+      "id": "p070",
+      "name": "Devon Silva",
+      "role": "Accountant",
+      "department": "Finance",
+      "email": "devon.silva@alderwick.example"
+    },
+    "p071": {
+      "type": "person",
+      "id": "p071",
+      "name": "Ines Kowalski",
+      "role": "Payroll Specialist",
+      "department": "Finance",
+      "email": "ines.kowalski@alderwick.example"
+    },
+    "p072": {
+      "type": "person",
+      "id": "p072",
+      "name": "Nadia Fried",
+      "role": "Payroll Specialist",
+      "department": "Finance",
+      "email": "nadia.fried@alderwick.example"
+    },
+    "p073": {
+      "type": "person",
+      "id": "p073",
+      "name": "Victor Larsen",
+      "role": "Procurement Specialist",
+      "department": "Finance",
+      "email": "victor.larsen@alderwick.example"
+    },
+    "p074": {
+      "type": "person",
+      "id": "p074",
+      "name": "Thandi Hassan",
+      "role": "Procurement Specialist",
+      "department": "Finance",
+      "email": "thandi.hassan@alderwick.example"
+    },
+    "p075": {
+      "type": "person",
+      "id": "p075",
+      "name": "Saoirse Rahman",
+      "role": "General Counsel",
+      "department": "Legal & Compliance",
+      "email": "saoirse.rahman@alderwick.example"
+    },
+    "p076": {
+      "type": "person",
+      "id": "p076",
+      "name": "Stefan Novak",
+      "role": "Corporate Counsel",
+      "department": "Legal & Compliance",
+      "email": "stefan.novak@alderwick.example"
+    },
+    "p077": {
+      "type": "person",
+      "id": "p077",
+      "name": "Mateus Vasquez",
+      "role": "Corporate Counsel",
+      "department": "Legal & Compliance",
+      "email": "mateus.vasquez@alderwick.example"
+    },
+    "p078": {
+      "type": "person",
+      "id": "p078",
+      "name": "Mara Whitfield",
+      "role": "Compliance Officer",
+      "department": "Legal & Compliance",
+      "email": "mara.whitfield@alderwick.example"
+    },
+    "p079": {
+      "type": "person",
+      "id": "p079",
+      "name": "Yusuf Vega",
+      "role": "Contracts Manager",
+      "department": "Legal & Compliance",
+      "email": "yusuf.vega@alderwick.example"
+    },
+    "p080": {
+      "type": "person",
+      "id": "p080",
+      "name": "Priya Nkosi",
+      "role": "Paralegal",
+      "department": "Legal & Compliance",
+      "email": "priya.nkosi@alderwick.example"
+    },
+    "p081": {
+      "type": "person",
+      "id": "p081",
+      "name": "Emeka Pritchard",
+      "role": "VP Customer Operations",
+      "department": "Customer Operations",
+      "email": "emeka.pritchard@alderwick.example"
+    },
+    "p082": {
+      "type": "person",
+      "id": "p082",
+      "name": "Dmitri Torres",
+      "role": "Support Manager",
+      "department": "Customer Operations",
+      "email": "dmitri.torres@alderwick.example"
+    },
+    "p083": {
+      "type": "person",
+      "id": "p083",
+      "name": "Imani Byrne",
+      "role": "Support Manager",
+      "department": "Customer Operations",
+      "email": "imani.byrne@alderwick.example"
+    },
+    "p084": {
+      "type": "person",
+      "id": "p084",
+      "name": "Emil Okeke",
+      "role": "Support Engineer",
+      "department": "Customer Operations",
+      "email": "emil.okeke@alderwick.example"
+    },
+    "p085": {
+      "type": "person",
+      "id": "p085",
+      "name": "Clara Lindqvist",
+      "role": "Support Engineer",
+      "department": "Customer Operations",
+      "email": "clara.lindqvist@alderwick.example"
+    },
+    "p086": {
+      "type": "person",
+      "id": "p086",
+      "name": "Mateo Osei",
+      "role": "Support Engineer",
+      "department": "Customer Operations",
+      "email": "mateo.osei@alderwick.example"
+    },
+    "p087": {
+      "type": "person",
+      "id": "p087",
+      "name": "Henrik Costa",
+      "role": "Support Engineer",
+      "department": "Customer Operations",
+      "email": "henrik.costa@alderwick.example"
+    },
+    "p088": {
+      "type": "person",
+      "id": "p088",
+      "name": "Lucia Abara",
+      "role": "Support Engineer",
+      "department": "Customer Operations",
+      "email": "lucia.abara@alderwick.example"
+    },
+    "p089": {
+      "type": "person",
+      "id": "p089",
+      "name": "Graham Ellison",
+      "role": "Support Engineer",
+      "department": "Customer Operations",
+      "email": "graham.ellison@alderwick.example"
+    },
+    "p090": {
+      "type": "person",
+      "id": "p090",
+      "name": "Solveig Halvorsen",
+      "role": "Implementation Specialist",
+      "department": "Customer Operations",
+      "email": "solveig.halvorsen@alderwick.example"
+    },
+    "p091": {
+      "type": "person",
+      "id": "p091",
+      "name": "Naomi Visser",
+      "role": "Implementation Specialist",
+      "department": "Customer Operations",
+      "email": "naomi.visser@alderwick.example"
+    },
+    "p092": {
+      "type": "person",
+      "id": "p092",
+      "name": "Camille Mehta",
+      "role": "Implementation Specialist",
+      "department": "Customer Operations",
+      "email": "camille.mehta@alderwick.example"
+    },
+    "post001": {
+      "type": "post",
+      "id": "post001",
+      "author": "p001",
+      "platform": "linkedin",
+      "date": "2026-09-20",
+      "text": "Proud of the team for shipping AR-9 sensor gateway ahead of schedule. Huge effort across Devices and Platform.",
+      "author_person": "Joaquin Pillai"
+    },
+    "post002": {
+      "type": "post",
+      "id": "post002",
+      "author": "p002",
+      "platform": "linkedin",
+      "date": "2026-10-21",
+      "text": "Excited to speak at MeshOS firmware 4.x next month - come say hi if you are around.",
+      "author_person": "Hana Ademola"
+    },
+    "post003": {
+      "type": "post",
+      "id": "post003",
+      "author": "p003",
+      "platform": "linkedin",
+      "date": "2026-08-26",
+      "text": "We are hiring for Project Kestrel. DM me if you know great people.",
+      "author_person": "Elena Duval"
+    },
+    "post004": {
+      "type": "post",
+      "id": "post004",
+      "author": "p004",
+      "platform": "linkedin",
+      "date": "2026-10-25",
+      "text": "Great progress on Project Heron this quarter - the demo at the all-hands was a milestone.",
+      "author_person": "Sofia Szabo"
+    },
+    "post005": {
+      "type": "post",
+      "id": "post005",
+      "author": "p005",
+      "platform": "x",
+      "date": "2026-08-11",
+      "text": "Project Merlin update: rollout rings are holding, error budget intact.",
+      "author_person": "Ravi Mensah"
+    },
+    "post006": {
+      "type": "post",
+      "id": "post006",
+      "author": "p006",
+      "platform": "linkedin",
+      "date": "2026-08-28",
+      "text": "Kudos to the crew behind Project Osprey. Two years of work paying off.",
+      "author_person": "Kasper Bell"
+    },
+    "post007": {
+      "type": "post",
+      "id": "post007",
+      "author": "p007",
+      "platform": "linkedin",
+      "date": "2026-08-13",
+      "text": "Proud of the team for shipping Low-power mesh time-sync for industrial sensors ahead of schedule. Huge effort across Devices and Platform.",
+      "author_person": "Dalia Beaumont"
+    },
+    "post008": {
+      "type": "post",
+      "id": "post008",
+      "author": "p008",
+      "platform": "linkedin",
+      "date": "2026-09-09",
+      "text": "Excited to speak at Backpressure-aware streaming telemetry ingest next month - come say hi if you are around.",
+      "author_person": "Aisha Lund"
+    },
+    "post009": {
+      "type": "post",
+      "id": "post009",
+      "author": "p013",
+      "platform": "linkedin",
+      "date": "2026-11-05",
+      "text": "We are hiring for SecureComm Expo 2026. DM me if you know great people.",
+      "author_person": "Thandi Ali"
+    },
+    "post010": {
+      "type": "post",
+      "id": "post010",
+      "author": "p014",
+      "platform": "linkedin",
+      "date": "2026-09-10",
+      "text": "Great progress on Alderwick All-Hands Q4 this quarter - the demo at the all-hands was a milestone.",
+      "author_person": "Saoirse McAllister"
+    },
+    "post011": {
+      "type": "post",
+      "id": "post011",
+      "author": "p015",
+      "platform": "x",
+      "date": "2026-09-24",
+      "text": "Project Puffin update: rollout rings are holding, error budget intact.",
+      "author_person": "Stefan Diallo"
+    },
+    "post012": {
+      "type": "post",
+      "id": "post012",
+      "author": "p032",
+      "platform": "linkedin",
+      "date": "2026-10-16",
+      "text": "Kudos to the crew behind AR-9 sensor gateway. Two years of work paying off.",
+      "author_person": "Arjun Vega"
+    },
+    "post013": {
+      "type": "post",
+      "id": "post013",
+      "author": "p047",
+      "platform": "linkedin",
+      "date": "2026-11-07",
+      "text": "Proud of the team for shipping MeshOS firmware 4.x ahead of schedule. Huge effort across Devices and Platform.",
+      "author_person": "Aaron Donnelly"
+    },
+    "post014": {
+      "type": "post",
+      "id": "post014",
+      "author": "p054",
+      "platform": "linkedin",
+      "date": "2026-08-25",
+      "text": "Excited to speak at Project Kestrel next month - come say hi if you are around.",
+      "author_person": "Anouk Jensen"
+    },
+    "post015": {
+      "type": "post",
+      "id": "post015",
+      "author": "p057",
+      "platform": "linkedin",
+      "date": "2026-09-09",
+      "text": "We are hiring for Project Heron. DM me if you know great people.",
+      "author_person": "Lucas Ademola"
+    },
+    "post016": {
+      "type": "post",
+      "id": "post016",
+      "author": "p065",
+      "platform": "linkedin",
+      "date": "2026-09-18",
+      "text": "Great progress on Project Merlin this quarter - the demo at the all-hands was a milestone.",
+      "author_person": "Sofia Levi"
+    },
+    "post017": {
+      "type": "post",
+      "id": "post017",
+      "author": "p075",
+      "platform": "x",
+      "date": "2026-09-02",
+      "text": "Project Osprey update: rollout rings are holding, error budget intact.",
+      "author_person": "Saoirse Rahman"
+    },
+    "post018": {
+      "type": "post",
+      "id": "post018",
+      "author": "p081",
+      "platform": "linkedin",
+      "date": "2026-10-05",
+      "text": "Kudos to the crew behind Low-power mesh time-sync for industrial sensors. Two years of work paying off.",
+      "author_person": "Emeka Pritchard"
+    },
+    "post019": {
+      "type": "post",
+      "id": "post019",
+      "author": "p001",
+      "platform": "linkedin",
+      "date": "2026-11-05",
+      "text": "Proud of the team for shipping Backpressure-aware streaming telemetry ingest ahead of schedule. Huge effort across Devices and Platform.",
+      "author_person": "Joaquin Pillai"
+    },
+    "post020": {
+      "type": "post",
+      "id": "post020",
+      "author": "p002",
+      "platform": "linkedin",
+      "date": "2026-09-08",
+      "text": "Excited to speak at SecureComm Expo 2026 next month - come say hi if you are around.",
+      "author_person": "Hana Ademola"
+    },
+    "post021": {
+      "type": "post",
+      "id": "post021",
+      "author": "p003",
+      "platform": "linkedin",
+      "date": "2026-10-25",
+      "text": "We are hiring for Alderwick All-Hands Q4. DM me if you know great people.",
+      "author_person": "Elena Duval"
+    },
+    "post022": {
+      "type": "post",
+      "id": "post022",
+      "author": "p004",
+      "platform": "linkedin",
+      "date": "2026-11-11",
+      "text": "Great progress on Project Puffin this quarter - the demo at the all-hands was a milestone.",
+      "author_person": "Sofia Szabo"
+    },
+    "post023": {
+      "type": "post",
+      "id": "post023",
+      "author": "p005",
+      "platform": "x",
+      "date": "2026-09-09",
+      "text": "AR-9 sensor gateway update: rollout rings are holding, error budget intact.",
+      "author_person": "Ravi Mensah"
+    },
+    "post024": {
+      "type": "post",
+      "id": "post024",
+      "author": "p006",
+      "platform": "linkedin",
+      "date": "2026-09-05",
+      "text": "Kudos to the crew behind MeshOS firmware 4.x. Two years of work paying off.",
+      "author_person": "Kasper Bell"
+    },
+    "post025": {
+      "type": "post",
+      "id": "post025",
+      "author": "p007",
+      "platform": "linkedin",
+      "date": "2026-08-18",
+      "text": "Proud of the team for shipping Project Kestrel ahead of schedule. Huge effort across Devices and Platform.",
+      "author_person": "Dalia Beaumont"
+    },
+    "post026": {
+      "type": "post",
+      "id": "post026",
+      "author": "p008",
+      "platform": "linkedin",
+      "date": "2026-08-26",
+      "text": "Excited to speak at Project Heron next month - come say hi if you are around.",
+      "author_person": "Aisha Lund"
+    },
+    "post027": {
+      "type": "post",
+      "id": "post027",
+      "author": "p013",
+      "platform": "linkedin",
+      "date": "2026-09-03",
+      "text": "We are hiring for Project Merlin. DM me if you know great people.",
+      "author_person": "Thandi Ali"
+    },
+    "post028": {
+      "type": "post",
+      "id": "post028",
+      "author": "p014",
+      "platform": "linkedin",
+      "date": "2026-09-15",
+      "text": "Great progress on Project Osprey this quarter - the demo at the all-hands was a milestone.",
+      "author_person": "Saoirse McAllister"
+    },
+    "post029": {
+      "type": "post",
+      "id": "post029",
+      "author": "p015",
+      "platform": "x",
+      "date": "2026-08-07",
+      "text": "Low-power mesh time-sync for industrial sensors update: rollout rings are holding, error budget intact.",
+      "author_person": "Stefan Diallo"
+    },
+    "post030": {
+      "type": "post",
+      "id": "post030",
+      "author": "p032",
+      "platform": "linkedin",
+      "date": "2026-10-07",
+      "text": "Kudos to the crew behind Backpressure-aware streaming telemetry ingest. Two years of work paying off.",
+      "author_person": "Arjun Vega"
+    },
+    "post031": {
+      "type": "post",
+      "id": "post031",
+      "author": "p047",
+      "platform": "linkedin",
+      "date": "2026-09-12",
+      "text": "Proud of the team for shipping SecureComm Expo 2026 ahead of schedule. Huge effort across Devices and Platform.",
+      "author_person": "Aaron Donnelly"
+    },
+    "post032": {
+      "type": "post",
+      "id": "post032",
+      "author": "p054",
+      "platform": "linkedin",
+      "date": "2026-10-27",
+      "text": "Excited to speak at Alderwick All-Hands Q4 next month - come say hi if you are around.",
+      "author_person": "Anouk Jensen"
+    },
+    "post033": {
+      "type": "post",
+      "id": "post033",
+      "author": "p057",
+      "platform": "linkedin",
+      "date": "2026-11-02",
+      "text": "We are hiring for Project Puffin. DM me if you know great people.",
+      "author_person": "Lucas Ademola"
+    },
+    "post034": {
+      "type": "post",
+      "id": "post034",
+      "author": "p065",
+      "platform": "linkedin",
+      "date": "2026-09-08",
+      "text": "Great progress on AR-9 sensor gateway this quarter - the demo at the all-hands was a milestone.",
+      "author_person": "Sofia Levi"
+    },
+    "post035": {
+      "type": "post",
+      "id": "post035",
+      "author": "p075",
+      "platform": "x",
+      "date": "2026-08-19",
+      "text": "MeshOS firmware 4.x update: rollout rings are holding, error budget intact.",
+      "author_person": "Saoirse Rahman"
+    },
+    "post036": {
+      "type": "post",
+      "id": "post036",
+      "author": "p081",
+      "platform": "linkedin",
+      "date": "2026-09-29",
+      "text": "Kudos to the crew behind Project Kestrel. Two years of work paying off.",
+      "author_person": "Emeka Pritchard"
+    },
+    "post037": {
+      "type": "post",
+      "id": "post037",
+      "author": "p001",
+      "platform": "linkedin",
+      "date": "2026-08-19",
+      "text": "Proud of the team for shipping Project Heron ahead of schedule. Huge effort across Devices and Platform.",
+      "author_person": "Joaquin Pillai"
+    },
+    "post038": {
+      "type": "post",
+      "id": "post038",
+      "author": "p002",
+      "platform": "linkedin",
+      "date": "2026-09-13",
+      "text": "Excited to speak at Project Merlin next month - come say hi if you are around.",
+      "author_person": "Hana Ademola"
+    },
+    "post039": {
+      "type": "post",
+      "id": "post039",
+      "author": "p003",
+      "platform": "linkedin",
+      "date": "2026-08-22",
+      "text": "We are hiring for Project Osprey. DM me if you know great people.",
+      "author_person": "Elena Duval"
+    },
+    "post040": {
+      "type": "post",
+      "id": "post040",
+      "author": "p004",
+      "platform": "linkedin",
+      "date": "2026-09-04",
+      "text": "Great progress on Low-power mesh time-sync for industrial sensors this quarter - the demo at the all-hands was a milestone.",
+      "author_person": "Sofia Szabo"
+    },
+    "ent001": {
+      "type": "product",
+      "id": "ent001",
+      "name": "AR-9 sensor gateway",
+      "description": "Ruggedized industrial IoT gateway with OTA fleet updates."
+    },
+    "ent002": {
+      "type": "product",
+      "id": "ent002",
+      "name": "MeshOS firmware 4.x",
+      "description": "Low-power mesh networking firmware for sensor fleets."
+    },
+    "ent003": {
+      "type": "project",
+      "id": "ent003",
+      "name": "Project Kestrel",
+      "alias": "Kestrel",
+      "status": "in progress",
+      "description": "Next-gen fleet telemetry platform unifying devices, ingest and alerting; flagship engineering program."
+    },
+    "ent004": {
+      "type": "project",
+      "id": "ent004",
+      "name": "Project Heron",
+      "alias": "Heron",
+      "status": "in progress",
+      "description": "OTA rollout automation and staged rollout rings for MeshOS 4.2."
+    },
+    "ent005": {
+      "type": "project",
+      "id": "ent005",
+      "name": "Project Merlin",
+      "alias": "Merlin",
+      "status": "planned",
+      "description": "Customer-facing analytics dashboards on the telemetry lakehouse."
+    },
+    "ent006": {
+      "type": "project",
+      "id": "ent006",
+      "name": "Project Osprey",
+      "alias": "Osprey",
+      "status": "in progress",
+      "description": "DACH region sales expansion: two new AE pods and partner enablement."
+    },
+    "ent007": {
+      "type": "patent",
+      "id": "ent007",
+      "name": "Low-power mesh time-sync for industrial sensors",
+      "number": "GB2615477B"
+    },
+    "ent008": {
+      "type": "patent",
+      "id": "ent008",
+      "name": "Backpressure-aware streaming telemetry ingest",
+      "number": "GB2620113A"
+    },
+    "ent009": {
+      "type": "event",
+      "id": "ent009",
+      "name": "SecureComm Expo 2026",
+      "location": "Manchester, UK",
+      "date": "2026-11-17"
+    },
+    "ent010": {
+      "type": "event",
+      "id": "ent010",
+      "name": "Alderwick All-Hands Q4",
+      "location": "Leeds HQ + remote",
+      "date": "2026-11-05"
+    },
+    "ent011": {
+      "type": "system",
+      "id": "ent011",
+      "name": "Okta SSO (IdP)",
+      "description": "Company identity provider; migration to new tenant completed October 2026."
+    },
+    "ent012": {
+      "type": "system",
+      "id": "ent012",
+      "name": "NetSuite ERP",
+      "description": "Finance system of record for invoices, procurement and month-end close."
+    },
+    "ent013": {
+      "type": "system",
+      "id": "ent013",
+      "name": "Lattice HRIS",
+      "description": "Performance review and benefits administration platform."
+    },
+    "ent014": {
+      "type": "project",
+      "id": "ent014",
+      "name": "Project Puffin",
+      "alias": "Puffin",
+      "status": "in progress",
+      "description": "Support tooling consolidation and new customer portal."
+    },
+    "ent015": {
+      "type": "system",
+      "id": "ent015",
+      "name": "Greenhouse ATS",
+      "description": "Recruiting pipeline and offer management."
+    }
+  },
+  "edges": [
+    {
+      "src": "p002",
+      "dst": "p001",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p001",
+      "dst": "p002",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p003",
+      "dst": "p001",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p001",
+      "dst": "p003",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p004",
+      "dst": "p001",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p001",
+      "dst": "p004",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p005",
+      "dst": "p004",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p004",
+      "dst": "p005",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p006",
+      "dst": "p005",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p005",
+      "dst": "p006",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p007",
+      "dst": "p005",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p005",
+      "dst": "p007",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p008",
+      "dst": "p005",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p005",
+      "dst": "p008",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p009",
+      "dst": "p008",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p008",
+      "dst": "p009",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p010",
+      "dst": "p008",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p008",
+      "dst": "p010",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p011",
+      "dst": "p008",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p008",
+      "dst": "p011",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p012",
+      "dst": "p008",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p008",
+      "dst": "p012",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p013",
+      "dst": "p008",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p008",
+      "dst": "p013",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p014",
+      "dst": "p008",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p008",
+      "dst": "p014",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p015",
+      "dst": "p008",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p008",
+      "dst": "p015",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p016",
+      "dst": "p008",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p008",
+      "dst": "p016",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p017",
+      "dst": "p008",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p008",
+      "dst": "p017",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p018",
+      "dst": "p008",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p008",
+      "dst": "p018",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p019",
+      "dst": "p008",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p008",
+      "dst": "p019",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p020",
+      "dst": "p008",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p008",
+      "dst": "p020",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p021",
+      "dst": "p008",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p008",
+      "dst": "p021",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p022",
+      "dst": "p008",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p008",
+      "dst": "p022",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p023",
+      "dst": "p008",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p008",
+      "dst": "p023",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p024",
+      "dst": "p008",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p008",
+      "dst": "p024",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p025",
+      "dst": "p008",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p008",
+      "dst": "p025",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p026",
+      "dst": "p008",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p008",
+      "dst": "p026",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p027",
+      "dst": "p008",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p008",
+      "dst": "p027",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p028",
+      "dst": "p008",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p008",
+      "dst": "p028",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p029",
+      "dst": "p008",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p008",
+      "dst": "p029",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p030",
+      "dst": "p008",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p008",
+      "dst": "p030",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p031",
+      "dst": "p008",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p008",
+      "dst": "p031",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p032",
+      "dst": "p003",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p003",
+      "dst": "p032",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p033",
+      "dst": "p032",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p032",
+      "dst": "p033",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p034",
+      "dst": "p032",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p032",
+      "dst": "p034",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p035",
+      "dst": "p032",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p032",
+      "dst": "p035",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p036",
+      "dst": "p032",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p032",
+      "dst": "p036",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p037",
+      "dst": "p032",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p032",
+      "dst": "p037",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p038",
+      "dst": "p032",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p032",
+      "dst": "p038",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p039",
+      "dst": "p032",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p032",
+      "dst": "p039",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p040",
+      "dst": "p032",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p032",
+      "dst": "p040",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p041",
+      "dst": "p032",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p032",
+      "dst": "p041",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p042",
+      "dst": "p032",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p032",
+      "dst": "p042",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p043",
+      "dst": "p032",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p032",
+      "dst": "p043",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p044",
+      "dst": "p032",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p032",
+      "dst": "p044",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p045",
+      "dst": "p032",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p032",
+      "dst": "p045",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p046",
+      "dst": "p032",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p032",
+      "dst": "p046",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p047",
+      "dst": "p003",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p003",
+      "dst": "p047",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p048",
+      "dst": "p047",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p047",
+      "dst": "p048",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p049",
+      "dst": "p047",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p047",
+      "dst": "p049",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p050",
+      "dst": "p047",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p047",
+      "dst": "p050",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p051",
+      "dst": "p047",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p047",
+      "dst": "p051",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p052",
+      "dst": "p051",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p051",
+      "dst": "p052",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p053",
+      "dst": "p051",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p051",
+      "dst": "p053",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p054",
+      "dst": "p047",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p047",
+      "dst": "p054",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p055",
+      "dst": "p054",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p054",
+      "dst": "p055",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p056",
+      "dst": "p054",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p054",
+      "dst": "p056",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p057",
+      "dst": "p003",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p003",
+      "dst": "p057",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p058",
+      "dst": "p057",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p057",
+      "dst": "p058",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p059",
+      "dst": "p057",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p057",
+      "dst": "p059",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p060",
+      "dst": "p057",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p057",
+      "dst": "p060",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p061",
+      "dst": "p057",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p057",
+      "dst": "p061",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p062",
+      "dst": "p057",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p057",
+      "dst": "p062",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p063",
+      "dst": "p057",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p057",
+      "dst": "p063",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p064",
+      "dst": "p057",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p057",
+      "dst": "p064",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p065",
+      "dst": "p002",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p002",
+      "dst": "p065",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p066",
+      "dst": "p065",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p065",
+      "dst": "p066",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p067",
+      "dst": "p065",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p065",
+      "dst": "p067",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p068",
+      "dst": "p065",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p065",
+      "dst": "p068",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p069",
+      "dst": "p065",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p065",
+      "dst": "p069",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p070",
+      "dst": "p065",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p065",
+      "dst": "p070",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p071",
+      "dst": "p065",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p065",
+      "dst": "p071",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p072",
+      "dst": "p065",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p065",
+      "dst": "p072",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p073",
+      "dst": "p065",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p065",
+      "dst": "p073",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p074",
+      "dst": "p065",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p065",
+      "dst": "p074",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p075",
+      "dst": "p002",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p002",
+      "dst": "p075",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p076",
+      "dst": "p075",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p075",
+      "dst": "p076",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p077",
+      "dst": "p075",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p075",
+      "dst": "p077",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p078",
+      "dst": "p075",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p075",
+      "dst": "p078",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p079",
+      "dst": "p075",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p075",
+      "dst": "p079",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p080",
+      "dst": "p079",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p079",
+      "dst": "p080",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p081",
+      "dst": "p003",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p003",
+      "dst": "p081",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p082",
+      "dst": "p081",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p081",
+      "dst": "p082",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p083",
+      "dst": "p081",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p081",
+      "dst": "p083",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p084",
+      "dst": "p083",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p083",
+      "dst": "p084",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p085",
+      "dst": "p083",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p083",
+      "dst": "p085",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p086",
+      "dst": "p083",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p083",
+      "dst": "p086",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p087",
+      "dst": "p083",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p083",
+      "dst": "p087",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p088",
+      "dst": "p083",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p083",
+      "dst": "p088",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p089",
+      "dst": "p083",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p083",
+      "dst": "p089",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p090",
+      "dst": "p083",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p083",
+      "dst": "p090",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p091",
+      "dst": "p083",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p083",
+      "dst": "p091",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p092",
+      "dst": "p083",
+      "type": "REPORTS_TO"
+    },
+    {
+      "src": "p083",
+      "dst": "p092",
+      "type": "MANAGES"
+    },
+    {
+      "src": "p001",
+      "dst": "p002",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p001",
+      "dst": "p003",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p002",
+      "dst": "p003",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p002",
+      "dst": "p004",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p003",
+      "dst": "p004",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p004",
+      "dst": "p001",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p005",
+      "dst": "p006",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p005",
+      "dst": "p007",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p006",
+      "dst": "p007",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p006",
+      "dst": "p008",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p007",
+      "dst": "p008",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p007",
+      "dst": "p009",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p008",
+      "dst": "p009",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p008",
+      "dst": "p010",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p009",
+      "dst": "p010",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p009",
+      "dst": "p011",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p010",
+      "dst": "p011",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p010",
+      "dst": "p012",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p011",
+      "dst": "p012",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p011",
+      "dst": "p013",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p012",
+      "dst": "p013",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p012",
+      "dst": "p014",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p013",
+      "dst": "p014",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p013",
+      "dst": "p015",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p014",
+      "dst": "p015",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p014",
+      "dst": "p016",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p015",
+      "dst": "p016",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p015",
+      "dst": "p017",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p016",
+      "dst": "p017",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p016",
+      "dst": "p018",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p017",
+      "dst": "p018",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p017",
+      "dst": "p019",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p018",
+      "dst": "p019",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p018",
+      "dst": "p020",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p019",
+      "dst": "p020",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p019",
+      "dst": "p021",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p020",
+      "dst": "p021",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p020",
+      "dst": "p022",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p021",
+      "dst": "p022",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p021",
+      "dst": "p023",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p022",
+      "dst": "p023",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p022",
+      "dst": "p024",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p023",
+      "dst": "p024",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p023",
+      "dst": "p025",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p024",
+      "dst": "p025",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p024",
+      "dst": "p026",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p025",
+      "dst": "p026",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p025",
+      "dst": "p027",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p026",
+      "dst": "p027",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p026",
+      "dst": "p028",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p027",
+      "dst": "p028",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p027",
+      "dst": "p029",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p028",
+      "dst": "p029",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p028",
+      "dst": "p030",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p029",
+      "dst": "p030",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p029",
+      "dst": "p031",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p030",
+      "dst": "p005",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p030",
+      "dst": "p031",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p031",
+      "dst": "p005",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p031",
+      "dst": "p006",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p032",
+      "dst": "p033",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p032",
+      "dst": "p034",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p033",
+      "dst": "p034",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p033",
+      "dst": "p035",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p034",
+      "dst": "p035",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p034",
+      "dst": "p036",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p035",
+      "dst": "p036",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p035",
+      "dst": "p037",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p036",
+      "dst": "p037",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p036",
+      "dst": "p038",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p037",
+      "dst": "p038",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p037",
+      "dst": "p039",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p038",
+      "dst": "p039",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p038",
+      "dst": "p040",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p039",
+      "dst": "p040",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p039",
+      "dst": "p041",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p040",
+      "dst": "p041",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p040",
+      "dst": "p042",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p041",
+      "dst": "p042",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p041",
+      "dst": "p043",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p042",
+      "dst": "p043",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p042",
+      "dst": "p044",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p043",
+      "dst": "p044",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p043",
+      "dst": "p045",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p044",
+      "dst": "p045",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p044",
+      "dst": "p046",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p045",
+      "dst": "p032",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p045",
+      "dst": "p046",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p046",
+      "dst": "p032",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p046",
+      "dst": "p033",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p047",
+      "dst": "p048",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p047",
+      "dst": "p049",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p048",
+      "dst": "p049",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p048",
+      "dst": "p050",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p049",
+      "dst": "p050",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p049",
+      "dst": "p051",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p050",
+      "dst": "p051",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p050",
+      "dst": "p052",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p051",
+      "dst": "p052",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p051",
+      "dst": "p053",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p052",
+      "dst": "p053",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p052",
+      "dst": "p054",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p053",
+      "dst": "p054",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p053",
+      "dst": "p055",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p054",
+      "dst": "p055",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p054",
+      "dst": "p056",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p055",
+      "dst": "p047",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p055",
+      "dst": "p056",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p056",
+      "dst": "p047",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p056",
+      "dst": "p048",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p057",
+      "dst": "p058",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p057",
+      "dst": "p059",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p058",
+      "dst": "p059",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p058",
+      "dst": "p060",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p059",
+      "dst": "p060",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p059",
+      "dst": "p061",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p060",
+      "dst": "p061",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p060",
+      "dst": "p062",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p061",
+      "dst": "p062",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p061",
+      "dst": "p063",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p062",
+      "dst": "p063",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p062",
+      "dst": "p064",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p063",
+      "dst": "p057",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p063",
+      "dst": "p064",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p064",
+      "dst": "p057",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p064",
+      "dst": "p058",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p065",
+      "dst": "p066",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p065",
+      "dst": "p067",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p066",
+      "dst": "p067",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p066",
+      "dst": "p068",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p067",
+      "dst": "p068",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p067",
+      "dst": "p069",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p068",
+      "dst": "p069",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p068",
+      "dst": "p070",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p069",
+      "dst": "p070",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p069",
+      "dst": "p071",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p070",
+      "dst": "p071",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p070",
+      "dst": "p072",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p071",
+      "dst": "p072",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p071",
+      "dst": "p073",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p072",
+      "dst": "p073",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p072",
+      "dst": "p074",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p073",
+      "dst": "p065",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p073",
+      "dst": "p074",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p074",
+      "dst": "p065",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p074",
+      "dst": "p066",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p075",
+      "dst": "p076",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p075",
+      "dst": "p077",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p076",
+      "dst": "p077",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p076",
+      "dst": "p078",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p077",
+      "dst": "p078",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p077",
+      "dst": "p079",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p078",
+      "dst": "p079",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p078",
+      "dst": "p080",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p079",
+      "dst": "p075",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p079",
+      "dst": "p080",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p080",
+      "dst": "p075",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p080",
+      "dst": "p076",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p081",
+      "dst": "p082",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p081",
+      "dst": "p083",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p082",
+      "dst": "p083",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p082",
+      "dst": "p084",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p083",
+      "dst": "p084",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p083",
+      "dst": "p085",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p084",
+      "dst": "p085",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p084",
+      "dst": "p086",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p085",
+      "dst": "p086",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p085",
+      "dst": "p087",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p086",
+      "dst": "p087",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p086",
+      "dst": "p088",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p087",
+      "dst": "p088",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p087",
+      "dst": "p089",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p088",
+      "dst": "p089",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p088",
+      "dst": "p090",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p089",
+      "dst": "p090",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p089",
+      "dst": "p091",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p090",
+      "dst": "p091",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p090",
+      "dst": "p092",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p091",
+      "dst": "p081",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p091",
+      "dst": "p092",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p092",
+      "dst": "p081",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "p092",
+      "dst": "p082",
+      "type": "WORKS_WITH"
+    },
+    {
+      "src": "post001",
+      "dst": "ent001",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post002",
+      "dst": "ent002",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post003",
+      "dst": "ent003",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post004",
+      "dst": "ent004",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post005",
+      "dst": "ent005",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post006",
+      "dst": "ent006",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post007",
+      "dst": "ent007",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post008",
+      "dst": "ent008",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post009",
+      "dst": "ent009",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post010",
+      "dst": "ent010",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post011",
+      "dst": "ent014",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post012",
+      "dst": "ent001",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post013",
+      "dst": "ent002",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post014",
+      "dst": "ent003",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post015",
+      "dst": "ent004",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post016",
+      "dst": "ent005",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post017",
+      "dst": "ent006",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post018",
+      "dst": "ent007",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post019",
+      "dst": "ent008",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post020",
+      "dst": "ent009",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post021",
+      "dst": "ent010",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post022",
+      "dst": "ent014",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post023",
+      "dst": "ent001",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post024",
+      "dst": "ent002",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post025",
+      "dst": "ent003",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post026",
+      "dst": "ent004",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post027",
+      "dst": "ent005",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post028",
+      "dst": "ent006",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post029",
+      "dst": "ent007",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post030",
+      "dst": "ent008",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post031",
+      "dst": "ent009",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post032",
+      "dst": "ent010",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post033",
+      "dst": "ent014",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post034",
+      "dst": "ent001",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post035",
+      "dst": "ent002",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post036",
+      "dst": "ent003",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post037",
+      "dst": "ent004",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post038",
+      "dst": "ent005",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post039",
+      "dst": "ent006",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "post040",
+      "dst": "ent007",
+      "type": "MENTIONS"
+    },
+    {
+      "src": "ent003",
+      "dst": "p005",
+      "type": "LED_BY"
+    },
+    {
+      "src": "ent004",
+      "dst": "p006",
+      "type": "LED_BY"
+    },
+    {
+      "src": "ent005",
+      "dst": "p007",
+      "type": "LED_BY"
+    },
+    {
+      "src": "ent007",
+      "dst": "p008",
+      "type": "INVENTED_BY"
+    },
+    {
+      "src": "ent008",
+      "dst": "p009",
+      "type": "INVENTED_BY"
+    },
+    {
+      "src": "ent009",
+      "dst": "p054",
+      "type": "OWNED_BY"
+    },
+    {
+      "src": "ent011",
+      "dst": "p026",
+      "type": "ADMINISTERED_BY"
+    },
+    {
+      "src": "ent012",
+      "dst": "p065",
+      "type": "ADMINISTERED_BY"
+    },
+    {
+      "src": "ent013",
+      "dst": "p057",
+      "type": "ADMINISTERED_BY"
+    },
+    {
+      "src": "ent015",
+      "dst": "p061",
+      "type": "ADMINISTERED_BY"
+    },
+    {
+      "src": "ent010",
+      "dst": "p001",
+      "type": "SPEAKER_AT"
+    },
+    {
+      "src": "ent009",
+      "dst": "p010",
+      "type": "SPEAKER_AT"
+    },
+    {
+      "src": "ent006",
+      "dst": "p032",
+      "type": "SPONSORED_BY"
+    },
+    {
+      "src": "p005",
+      "dst": "ent003",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p006",
+      "dst": "ent004",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p007",
+      "dst": "ent003",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p008",
+      "dst": "ent004",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p008",
+      "dst": "ent003",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p009",
+      "dst": "ent003",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p010",
+      "dst": "ent003",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p011",
+      "dst": "ent003",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p012",
+      "dst": "ent005",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p013",
+      "dst": "ent004",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p014",
+      "dst": "ent004",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p015",
+      "dst": "ent005",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p015",
+      "dst": "ent004",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p016",
+      "dst": "ent005",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p017",
+      "dst": "ent005",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p018",
+      "dst": "ent003",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p018",
+      "dst": "ent005",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p019",
+      "dst": "ent003",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p020",
+      "dst": "ent003",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p021",
+      "dst": "ent005",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p022",
+      "dst": "ent004",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p023",
+      "dst": "ent005",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p023",
+      "dst": "ent003",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p024",
+      "dst": "ent003",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p024",
+      "dst": "ent005",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p025",
+      "dst": "ent005",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p025",
+      "dst": "ent004",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p026",
+      "dst": "ent005",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p026",
+      "dst": "ent004",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p027",
+      "dst": "ent005",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p027",
+      "dst": "ent003",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p028",
+      "dst": "ent005",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p029",
+      "dst": "ent005",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p029",
+      "dst": "ent004",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p030",
+      "dst": "ent004",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p031",
+      "dst": "ent004",
+      "type": "WORKS_ON"
+    },
+    {
+      "src": "p031",
+      "dst": "ent003",
+      "type": "WORKS_ON"
+    }
+  ]
+}

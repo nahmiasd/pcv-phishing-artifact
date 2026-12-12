@@ -1,0 +1,54 @@
+{
+  "model_id": "answerdotai/ModernBERT-base",
+  "hyperparameters": {
+    "lr": 3e-05,
+    "max_len": 512,
+    "epochs": 3,
+    "batch_size": 16,
+    "weight_decay": 0.01,
+    "hardware": "Tesla T4 (14.6 GB VRAM, bf16)"
+  },
+  "table3_bulk_only": {
+    "arch_fpr": 0.55,
+    "mb_fpr": 48.34,
+    "sp_fpr": 99.55,
+    "pr_fpr": 8.5,
+    "recon_kg_r05": 20.4,
+    "jericho_r05": 92.0,
+    "paired_r05": 27.3,
+    "sp_auc": 0.421
+  },
+  "table3_bulk_dev": {
+    "arch_fpr": 0.58,
+    "mb_fpr": 0.32,
+    "sp_fpr": 74.85,
+    "pr_fpr": 0.05,
+    "recon_kg_r05": 0.3,
+    "jericho_r05": 46.0,
+    "paired_r05": 1.9,
+    "sp_auc": 0.568
+  },
+  "table4a_cv5": {
+    "paired": {
+      "auroc": 0.9998,
+      "r10": 100.0
+    },
+    "spearphishmx": {
+      "auroc": 0.9995,
+      "r10": 99.5
+    }
+  },
+  "table4b_transfer_src_fpr": {
+    "paired_to_10org": 99.5,
+    "10org_to_paired": 90.9,
+    "10org_to_ephish": 99.0,
+    "ephish_to_10org": 69.4
+  },
+  "table6_static_stealth": {
+    "realized_fpr": 0.91,
+    "clean": 99.9,
+    "A1": 100.0,
+    "A2": 100.0,
+    "A4_qwen": 100.0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "n_emails_slice": 2500,
+  "head": "CatBoost (GBDT) calibrated at 0.5% archival FPR",
+  "scores_only_reasoning_off": {
+    "schema_ok_pct": 100.0,
+    "gbdt_lure_recall_05_pct": 58.4,
+    "gbdt_mailbox_fpr_05_pct": 0.5,
+    "usd_per_1k": 0.205
+  },
+  "with_json_rationale": {
+    "schema_ok_pct": 100.0,
+    "gbdt_lure_recall_05_pct": 51.6,
+    "gbdt_mailbox_fpr_05_pct": 2.0,
+    "usd_per_1k": 0.228
+  },
+  "native_reasoning_low": {
+    "schema_ok_pct": 92.2,
+    "gbdt_lure_recall_05_pct": 42.6,
+    "gbdt_mailbox_fpr_05_pct": 2.0,
+    "usd_per_1k": 1.07,
+    "median_latency_s": 24.0
+  }
+}

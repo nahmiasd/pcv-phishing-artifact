@@ -1,0 +1,32 @@
+{
+  "total_logged_api_calls": 161100,
+  "valid_json_calls": 161100,
+  "validity_rate_pct": 100.0,
+  "ensemble_cost_per_1k_usd": 0.207,
+  "per_model": {
+    "hy4": {
+      "n": 51266,
+      "cost_per_1k": 0.0314,
+      "mean_ptok": 1166.3,
+      "mean_ctok": 84.0,
+      "p50_lat_s": 2.4,
+      "p95_lat_s": 10.61
+    },
+    "deepseek": {
+      "n": 51266,
+      "cost_per_1k": 0.052,
+      "mean_ptok": 1153.3,
+      "mean_ctok": 103.2,
+      "p50_lat_s": 2.74,
+      "p95_lat_s": 10.88
+    },
+    "glm": {
+      "n": 51266,
+      "cost_per_1k": 0.1236,
+      "mean_ptok": 1127.9,
+      "mean_ctok": 103.3,
+      "p50_lat_s": 3.33,
+      "p95_lat_s": 10.61
+    }
+  }
+}
